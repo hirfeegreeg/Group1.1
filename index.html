@@ -1,41 +1,178 @@
 <!DOCTYPE html>
-<html>
-<head> <title>FontFace.htm</title>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ICT Group 1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <style>
+    /* 🌈 Animated gradient background */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Source Code Pro', monospace;
+      color: #222;
+      background: linear-gradient(135deg, #f7f9ff, #d6e4ff, #f8f1ff);
+      background-size: 400% 400%;
+      animation: gradientMove 12s ease infinite;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ✨ Animated glowing title */
+    h1 {
+      text-align: center;
+      color: deeppink;
+      font-size: 48px;
+      margin-top: 60px;
+      letter-spacing: 1px;
+      transition: all 0.6s ease;
+      cursor: pointer;
+      text-shadow: 0 0 10px rgba(255, 20, 147, 0.6),
+                   0 0 25px rgba(255, 20, 147, 0.4);
+      animation: glowPulse 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes glowPulse {
+      0% {
+        text-shadow: 0 0 10px rgba(255, 20, 147, 0.5),
+                     0 0 20px rgba(255, 20, 147, 0.3);
+      }
+      100% {
+        text-shadow: 0 0 25px rgba(0, 102, 255, 0.9),
+                     0 0 45px rgba(255, 20, 147, 0.9);
+      }
+    }
+
+    h1:hover {
+      color: blue;
+      font-size: 60px;
+      letter-spacing: 2px;
+    }
+
+    /* 📋 List styles */
+    ol {
+      list-style-position: inside;
+      font-size: 20px;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    li {
+      background: rgba(255, 255, 255, 0.7);
+      margin: 15px 0;
+      padding: 18px 25px;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(6px);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    /* 🎞️ Sequential fade-in animation for each card */
+    li:nth-child(1) { animation-delay: 0.3s; }
+    li:nth-child(2) { animation-delay: 0.6s; }
+    li:nth-child(3) { animation-delay: 0.9s; }
+    li:nth-child(4) { animation-delay: 1.2s; }
+    li:nth-child(5) { animation-delay: 1.5s; }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    li:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    li span {
+      display: block;
+      font-size: 16px;
+      color: #333;
+      margin-top: 5px;
+    }
+
+    /* 🎨 Favorite colors preserved */
+    .name1 { color: blue; }
+    .name2 { color: purple; }
+    .name3 { color: hotpink; }
+    .name4 { color: red; }
+    .name5 { color: blue; }
+
+    /* 🖼️ Image styling */
+    img {
+      display: block;
+      margin: 60px auto;
+      width: 480px;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      opacity: 0;
+      animation: fadeInUp 1s ease 2s forwards;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    }
+
+    /* ✍️ Footer styling */
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+      margin: 40px 0 30px 0;
+      opacity: 0;
+      animation: fadeInUp 1s ease 2.5s forwards;
+    }
+  </style>
 </head>
+
 <body>
-    <h1>Font Face</h1>
-    <h4>A Boy's Dream</h4>
-    <h5>by Henry Kirkham</h5>
-    <p style="font-family: Calibri;">
-        On that old hill,
-    </p>
-    <p style="font-family: Arial Narrow;">
-        against a cloudy blue stream,
-    </p>
-    <p style="font-family: Times New Roman;">
-        waited the arms of an ever-young tree,
-    </p>
-    <p style="font-family: Bahnschrift;">
-        old and wise, his roots clinging to a layer of soil rolled thin,
-    </p>
-    <p style="font-family: Cambria;">
-        around the first rock England’s open plain could offer.
-    </p>
-    <p style="font-family: Comic Sans MS;">
-        Hanging in the sunlight of that springlike day,
-    </p>
-    <p style="font-family: Verdana;">
-        was one branch, its fingers grasping an old glass jar,
-    </p>
-    <p style="font-family: Trebuchet MS;">
-        full of memories, of laughter, of tears, of silent hopes and cries,
-    </p>
-    <p style="font-family: Rage Italic;">
-        of the nation’s songs that seemed to fade,
-    </p>
-    <p style="font-family: Berlin Sans FB;">
-        into memorial silence, old and gray.
-    </p>
-    <br>
+  <h1>Welcome to My Page</h1>
+
+  <ol>
+    <li class="name1">
+      1. Acupan, Chlouie Vien J.
+      <span>December 10, 2011</span>
+      <span>"God is good, all the time"</span>
+    </li>
+
+    <li class="name2">
+      2. Custodio, Marc Jassem
+      <span>May 16, 2012</span>
+      <span>"In case I don't see ya, good afternoon, good evening, and good night"</span>
+    </li>
+
+    <li class="name3">
+      3. Dela Fuente, Ellyse Jera M.
+      <span>December 04, 2011</span>
+      <span>"One step at a time"</span>
+    </li>
+
+    <li class="name4">
+      4. Madria, John Wilem M.
+      <span>December 09, 2011</span>
+      <span>"Wassup mga g"</span>
+    </li>
+
+    <li class="name5">
+      5. Rivero, Neal Kurvy B.
+      <span>March 24, 2012</span>
+      <span>"Isang bato, isang semento, Monumento"</span>
+    </li>
+  </ol>
+
+  <img src="groupphoto.jpg" alt="width="500" height="500">
+
+  <footer>© 2025 ICT Group 1 — All Rights Reserved</footer>
 </body>
 </html>
